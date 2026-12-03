@@ -7,6 +7,8 @@ tags: ["building", "noteser", "testing"]
 draft: false
 ---
 
+_I wrote this post with the help of Claude, an AI model, from my own notes._
+
 In May I shipped a fix to noteser that passed 1,462 automated tests and broke on a real phone anyway. Here is the whole story, because the failure is more useful than the fix.
 
 I wrote in [Building with zero hand-written code](https://thetechjon.com/posts/zero-hand-written-code) that I do not read every line of noteser. What I do instead is move fast and test. This post is about where testing stops.
@@ -55,3 +57,7 @@ Some changes can only be verified on the device they run on, with the data they 
 So the rule I kept: ship risky sync and mobile changes to a preview first, and test them on the device, with a real vault, before production. Not every change. Just the ones where the failure lives in a place the tests cannot reach.
 
 1,462 green tests felt like proof. It was proof of the logic. The phone was the proof of the reality, and the phone is the only one that gets to vote on whether sync actually works.
+
+---
+
+I also wrote a book: [Night Builds](https://www.amazon.com/dp/B0H4DMRJTF), about how I use Claude to build real systems next to a full-time job. It is on Kindle.
