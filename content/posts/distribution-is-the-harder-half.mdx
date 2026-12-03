@@ -1,0 +1,70 @@
+---
+title: "Distribution is the harder half"
+slug: "distribution-is-the-harder-half"
+date: "2026-12-03"
+description: "A reader asked for the distribution post. This is a progress report, not a method: a removed Reddit post, two small tools, writing again, and a book."
+tags: ["building", "noteser", "distribution"]
+draft: false
+---
+
+_I wrote this post with the help of Claude, an AI model, from my own notes and numbers._
+
+A reader commented on Medium under [Building with zero hand-written code](https://thetechjon.com/posts/zero-hand-written-code) and ended with a line I keep thinking about: "Looking forward to the distribution post, since that's the half I find harder too."
+
+I replied with thanks. I said I was working on it, and that it is the biggest challenge.
+
+This is that post. It is a progress report, not a method, because I do not have a method. It is a list of what I tried and the numbers I can stand behind.
+
+## The week I went public
+
+noteser is a browser-based notes app with GitHub sync. On 29 May I shifted from building it to showing it to people. Here is what I did:
+
+1. **A demo clip.** A 12-second clip on the welcome page: connect GitHub, pick a repo, type a note, watch it sync.
+2. **Two community posts.** One in a large notes-app subreddit and one in r/SideProject, both on 30 May.
+3. **Plumbing.** On 31 May I added an email signup form and analytics, and opened good-first-issue tickets for newcomers.
+
+The first day of analytics counted 14 visitors and 27 page views. Reddit was the referrer for three of them and GitHub for one.
+
+Outside pull requests came in too. Between 31 May and 7 July, five other GitHub accounts sent 15, and 13 were merged. One account sent 11 of them. The last one arrived on 7 July. On 2 December the repo had 4 stars from other accounts and 4 forks.
+
+## The post that was removed
+
+The post in the notes-app subreddit was a text post with the demo clip. I put it up on the afternoon of 30 May. In the first hour it had 614 views and no comments.
+
+Then the moderators removed it. The message said the post violated the community rules and told me to read the pinned posts. I wrote back, politely, and asked which rule I had broken.
+
+## Two small tools
+
+Both appeared on 3 June.
+
+**reddit-research** is a command-line tool that only reads. It lists threads from the last 48 hours, across seven subreddits, with at least 3 comments or 10 upvotes, and it skips posts that announce a project. It exists to find places where a useful comment is possible, not a pitch. My rules for it: write each comment by hand, and do not link noteser unless someone asks for a tool. That is the opposite of what I did on 30 May. The catch is that Reddit often answers a script with a 403 error. I also applied for official API access. By 14 June the only reply was an automatic one, so I parked the request.
+
+**awesome-noteser** is a curated list of plugins, themes and resources for noteser. It exists so plugins can be found, and adding one takes a pull request. It lists eight plugins, and all eight ship with noteser itself. On 2 December it had 0 stars, 0 forks, 0 issues and 0 pull requests. Nobody has submitted anything yet.
+
+## Writing is the channel I control
+
+On 22 November I decided to write on Medium again. My profile already listed 23 stories from before the restart. On 28 November I published the first new one, [What unit tests cannot catch](https://thetechjon.com/posts/what-unit-tests-cannot-catch), and the count became 24. The next day the second one went out, the post Ehsan commented on.
+
+Each post goes on my own site, thetechjon.com, first. This one is the fourth. Medium gets a copy with a link back to the site as the original.
+
+I can point to one signal so far. A reader got to the last line of a post and asked for the next one.
+
+## A book
+
+The newest experiment is a book. Night Builds: How I use Claude to build real systems next to a full-time job is a Kindle ebook of about 41,000 words, at $4.99. I started it on 28 November, and it went live on Amazon on 1 December. I drafted it with Claude from my own notes, and the listing says so.
+
+The posts stay free. The book is a different thing: nine chapters, each with the setup written out step by step and the mistakes left in. It is in KDP Select, so for now it is sold on Amazon only. It went live the day before I wrote this, so there is nothing to report yet.
+
+## Three bets so far
+
+These are bets, not results.
+
+1. **Ask the moderators first.** I posted without checking with them. A message beforehand would have cost me nothing.
+2. **Lead with the problem, not the product.** reddit-research is built on that idea: it looks for questions I can answer, not places to announce.
+3. **Keep a page nobody can remove.** A moderator can take down a post. No moderator can take down my own site. Every post starts there.
+
+## What is next
+
+Building the thing was the easy half, and I am still working on the other one. For now the plan is one short post a week, each with a link to the book, and no paid ads at the start. If you have found a channel that works for you, I would like to hear which.
+
+If you want to try noteser, it is at [noteser.app](https://noteser.app). It runs entirely in your browser against a GitHub repo you control. If you want to see how I build with Claude next to a full-time job, the book is [Night Builds](https://www.amazon.com/dp/B0H4DMRJTF).
